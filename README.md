@@ -23,6 +23,10 @@ A modern, responsive crypto-themed landing page built using **HTML**, **Tailwind
 
 ---
 
+## Live
+
+[Live]( https://amrithaamzz.github.io/Crypto-Landing-Page/)
+
 ## SYSTEM SCREEN
 
 ![image](sys.PNG)
